@@ -17,7 +17,7 @@ People who are into dance music (e.g., house or dubstep) but don't know much abo
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| | | **12/1** <br /> [KO3](/blog/solo-advent-calendar-2026-ko3) | **12/2** <br /> Hiroshi Okubo | **12/3** <br /> Musicarus | **12/4** <br /> PROTOCOLLON | **12/5** <br /> MK (JPN) / Shadw |
+| | | **12/1** <br /> [KO3](/blog/solo-advent-calendar-2026-ko3) | **12/2** <br /> [Hiroshi Okubo](/blog/solo-advent-calendar-2026-hiroshi-okubo) | **12/3** <br /> Musicarus | **12/4** <br /> PROTOCOLLON | **12/5** <br /> MK (JPN) / Shadw |
 | **12/6** <br /> wavforme | **12/7** <br /> Roy Yano (ex-Dotnoi) | **12/8** <br /> Tom-i / That Fancy I | **12/9** <br /> SPRAYBOX | **12/10** <br /> REXY=DEXY | **12/11** <br /> Masayoshi Iimori | **12/12** <br /> WE DIE YOUNG |
 | **12/13** <br /> DANCERUSH STARDOM | **12/14** <br /> USAO / Shandy Kubota | **12/15** <br /> aran | **12/16** <br /> HARDCORE TANO*C | **12/17** <br /> Aiobahn | **12/18** <br /> Giga | **12/19** <br /> DE DE MOUSE |
 | **12/20** <br /> DEN-ON-BU | **12/21** <br /> MOTTO MUSIC | **12/22** <br /> picco | **12/23** <br /> Yunosuke | **12/24** <br /> kz / livetune | **12/25** <br /> TAKU INOUE | |
