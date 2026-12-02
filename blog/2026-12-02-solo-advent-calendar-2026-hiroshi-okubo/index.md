@@ -5,7 +5,9 @@ slug: solo-advent-calendar-2026-hiroshi-okubo
 
 本稿は「[日本のダンスミュージックシーンで活躍する、個人的に激アツなプロデューサー・レーベル](/blog/solo-advent-calendar-2026)」DAY 2 の記事です。
 
-夏はビーチ、夏は BBQ、はたまた夏は家でのリラックス。<br />どれも違う。夏は House。<br />毎年夏にリリースされる House のコンピレーションアルバム「AD:HOUSE」の影を追うと、そこには Hiroshi Okubo の姿がありました。
+夏はビーチ、夏は BBQ、はたまた夏は家でのリラックス。<br />——どれも違う。夏は House。
+
+毎年夏にリリースされる House のコンピレーションアルバム「AD:HOUSE」の影を追うと、そこには Hiroshi Okubo の姿がありました。
 
 {/* truncate */}
 
