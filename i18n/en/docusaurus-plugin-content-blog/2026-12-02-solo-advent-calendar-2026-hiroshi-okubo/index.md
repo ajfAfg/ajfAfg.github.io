@@ -5,7 +5,9 @@ slug: solo-advent-calendar-2026-hiroshi-okubo
 
 This post is Day 2 of my solo Advent calendar, "[My favorite producers and labels in the Japanese dance music scene](/blog/solo-advent-calendar-2026)."
 
-Summer means the beach, summer means BBQ, or summer means chilling at home.<br />Nope. Summer means house.<br />Trace the history of AD:HOUSE, a house compilation series released every summer, and you'll find Hiroshi Okubo there.
+Summer means the beach, summer means BBQ, or summer means chilling at home.<br />Nope. Summer means house.
+
+Trace the history of AD:HOUSE, a house compilation series released every summer, and you'll find Hiroshi Okubo there.
 
 {/* truncate */}
 
@@ -60,7 +62,7 @@ https://www.youtube.com/watch?v=CR-oeYfk9Rs
 
 In this post, I looked at Hiroshi Okubo's house tracks, focusing on the seasons and game music.
 
-So grab a copy of AD:HOUSE, featuring Hiroshi Okubo's irresistible vocal house. As AD:HOUSE always says, "Let'ts kick off our summer!"
+So grab a copy of AD:HOUSE, featuring Hiroshi Okubo's irresistible vocal house. As AD:HOUSE always says, "Let's kick off our summer!"
 
 - [Spotify](https://open.spotify.com/artist/1CXtHADk7NmTjiPMHmuxre)
 - [X](https://x.com/ookubon)
