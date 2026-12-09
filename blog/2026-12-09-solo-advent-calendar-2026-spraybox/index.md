@@ -28,11 +28,11 @@ SPRAYBOX はレーベルとしても活動しています。SPRAYBOX からリ�
 
 ## 国内外での熱狂の DJ プレイ
 
-サポート DJ 以外でも SPRAYBOX は活躍します。韓国、UK、オーストラリアなど、世界を駆ける彼らの DJ プレイの勢いは、地球全体を熱狂の渦に巻き込まんとするほどです:
+サポート DJ 以外でも SPRAYBOX は活躍しています。韓国、UK、オーストラリアなど、世界を駆ける彼らの DJ プレイの勢いは、地球全体を熱狂の渦に巻き込まんとするほどです:
 
 https://www.youtube.com/watch?v=TuovYGHXetA
 
-これは日本国内でも同様です。世界的なフェス Ultra Music Festival の日本版である Ultra Japan や、サブカル系のパーティー GOLD DISC などで DJ プレイする彼らは、普段 UK Garage に馴染みがない人たちにも着実にその良さを届けています。
+これは日本国内でも同様です。ストイックな UK Garage のパーティーである [RIP](https://x.com/RIP_TOKYO) では、UK Garage のコアなファンを熱狂させます。一方で、世界的なフェス Ultra Music Festival の日本版である [Ultra Japan](https://x.com/UltraJapan) や、サブカル系のパーティー [GOLD DISC](https://x.com/GOLDDISC_) などでは、普段 UK Garage に馴染みがない人たちにも着実にその良さを届けています。
 
 ## UK ダンスミュージックのレーベルとしての役割
 
@@ -44,11 +44,11 @@ SPRAYBOX は UK Garage に主軸を置いていますが、その他の UK の�
 
 ## 多様なバックグラウンドから生まれる色鮮やかな UK サウンド
 
-UK というインターセクションで出会った彼らですが、[そのバックグラウンドは多様](https://floormag.net/spraybox001/)です。音楽ゲームやアニソン、民族音楽、Ultra Music Festival など、幅広い文脈が交わった結果、新しい UK サウンドが生まれています。
+UK というインターセクションで出会った彼らですが、[そのバックグラウンドは多様](https://floormag.net/spraybox001/)です。音楽ゲームやアニソン、民族音楽、EDM など、幅広い文脈が交わった結果、新しい UK サウンドが生まれています。
 
 https://www.youtube.com/watch?v=CpMyh_mUY7w
 
-関連して、本アドベントカレンダーで度々触れている、サブカルとの接続にも積極的です。「THE RAVING SIMULATOR」というアルバムは、VTuber などのサブカルとの繋がりが強いシンガーを多数起用しています。例えば上記の「Jacotanu, Genick, ピーナッツくん, 嚩ᴴᴬᴷᵁ - Raving In The Simulation」は、VTuber であるピーナッツくんをシンガーとして起用した一曲です。リズム隊はストイックな仕上がりである一方で、そこにクラシカルな UK Garage ではなかなか聴かないポップな歌唱が見事に組み合わさり、めちゃくちゃ面白い。
+関連して、本アドベントカレンダーで度々触れている、サブカルとの接続にも積極的です。「THE RAVING SIMULATOR」というアルバムは、サブカルとの繋がりが強いシンガーを多数起用しています。例えば上記の「Jacotanu, Genick, ピーナッツくん, 嚩ᴴᴬᴷᵁ - Raving In The Simulation」は、VTuber であるピーナッツくんをシンガーとして起用した一曲です。リズム隊はストイックな仕上がりである一方で、そこにクラシカルな UK Garage ではなかなか聴かないポップな歌唱が見事に組み合わさり、めちゃくちゃ面白い。
 
 Genick は「[我々の強みとするUKガラージやベースラインのみならず、ジャングルやトランスも盛り込んで、全曲ボーカルを起用するという形を実現させました](https://magazine.tunecore.co.jp/stories/348505/2/)」と本アルバムを振り返ります。多様なバックグラウンドに加え、多様なカルチャーを取り込み UK サウンドを発展させんとする本作は、スプレー缶入りの箱の名を冠する SPRAYBOX らしい、色鮮やかな名盤です。
 
