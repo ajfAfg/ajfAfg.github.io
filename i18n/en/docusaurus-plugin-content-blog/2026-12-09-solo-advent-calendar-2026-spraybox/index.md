@@ -32,7 +32,7 @@ SPRAYBOX shines beyond support slots, too. They've played in South Korea, the UK
 
 https://www.youtube.com/watch?v=TuovYGHXetA
 
-The same goes for Japan. They play at events like Ultra Japan, the Japanese edition of the global festival Ultra Music Festival, and GOLD DISC, a party rooted in anime and game culture, steadily showing people who aren't familiar with UK garage how great it is.
+The same goes for Japan. At [RIP](https://x.com/RIP_TOKYO), a no-nonsense UK garage party, they get hardcore UK garage fans going. Meanwhile, at events like [Ultra Japan](https://x.com/UltraJapan), the Japanese edition of the global festival Ultra Music Festival, and [GOLD DISC](https://x.com/GOLDDISC_), a party rooted in anime and game culture, they steadily show people who aren't familiar with UK garage how great it is.
 
 ## Their Role as a UK Dance Music Label
 
@@ -44,11 +44,11 @@ SPRAYBOX focuses on UK garage, but it also covers other UK dance music. For exam
 
 ## A Vivid UK Sound Born from Diverse Backgrounds
 
-They came together at the intersection of UK music, but [their backgrounds are diverse](https://floormag.net/spraybox001/) (in Japanese). Rhythm games, anisong, folk music, Ultra Music Festival: a wide range of influences have come together, giving birth to a new UK sound.
+They came together at the intersection of UK music, but [their backgrounds are diverse](https://floormag.net/spraybox001/) (in Japanese). Rhythm games, anisong, folk music, EDM: a wide range of influences have come together, giving birth to a new UK sound.
 
 https://www.youtube.com/watch?v=CpMyh_mUY7w
 
-Related to that, SPRAYBOX is also eager to connect with anime and game culture, which I've mentioned many times in this Advent calendar. Their album "THE RAVING SIMULATOR" features many singers with strong ties to anime and game culture, including VTubers. For example, "Jacotanu, Genick, PeanutsKun, Haku - Raving In The Simulation," shown above, features the VTuber PeanutsKun as a singer. The rhythm section is stoic, but it's brilliantly paired with poppy vocals you rarely hear in classic UK garage, and the result is super interesting.
+Related to that, SPRAYBOX is also eager to connect with anime and game culture, which I've mentioned many times in this Advent calendar. Their album "THE RAVING SIMULATOR" features many singers with strong ties to anime and game culture. For example, "Jacotanu, Genick, PeanutsKun, Haku - Raving In The Simulation," shown above, features the VTuber PeanutsKun as a singer. The rhythm section is stoic, but it's brilliantly paired with poppy vocals you rarely hear in classic UK garage, and the result is super interesting.
 
 Looking back on the album, Genick said, "[On top of UK garage and bassline, which are our strengths, we also brought in jungle and trance, and made it happen with vocals on every track](https://magazine.tunecore.co.jp/stories/348505/2/)" (translated from Japanese). Pushing the UK sound forward by drawing on diverse backgrounds and diverse cultures, this album is a vivid masterpiece, true to the name SPRAYBOX, a box of spray cans.
 
