@@ -43,6 +43,12 @@ const config: Config = {
 	// For GitHub pages deployment, it is often '/<projectName>/'
 	baseUrl: "/",
 
+	// NOTE:
+	// GitHub Pages は末尾スラッシュなしの URL を末尾スラッシュ付きの URL へ 301 リダイレクトする。
+	// canonical や sitemap の URL をリダイレクト後の URL に揃えるため、末尾スラッシュを付ける。
+	// 参考: https://docusaurus.io/docs/api/docusaurus-config#trailingSlash
+	trailingSlash: true,
+
 	// GitHub pages deployment config.
 	// If you aren't using GitHub pages, you don't need these.
 	organizationName: "ajfAfg", // Usually your GitHub org/user name.
