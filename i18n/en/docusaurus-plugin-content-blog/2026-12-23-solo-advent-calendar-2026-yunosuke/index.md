@@ -1,5 +1,5 @@
 ---
-title: "Yunosuke: Vocaloid EDM (Broadly Speaking), Destroying Everything with Bass"
+title: "Yunosuke: Vocaloid EDM, Destroying Everything with Bass"
 slug: solo-advent-calendar-2026-yunosuke
 ---
 
