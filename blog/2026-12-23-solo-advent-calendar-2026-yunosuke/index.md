@@ -1,5 +1,5 @@
 ---
-title: "雄之助: ボカロ EDM（広義）、ベースで全てを破壊"
+title: "雄之助: ボカロ EDM、ベースで全てを破壊"
 slug: solo-advent-calendar-2026-yunosuke
 ---
 
