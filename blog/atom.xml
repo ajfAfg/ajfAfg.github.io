@@ -2,11 +2,69 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ajfafg.github.io/blog/</id>
     <title>ajfAfg's House Blog</title>
-    <updated>2026-12-25T00:00:00.000Z</updated>
+    <updated>2026-12-26T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://ajfafg.github.io/blog/"/>
     <subtitle>ajfAfg's House Blog</subtitle>
     <icon>https://ajfafg.github.io/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[一人アドベントカレンダー振り返り 2026]]></title>
+        <id>https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/</id>
+        <link href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/"/>
+        <updated>2026-12-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[記事「一人アドベントカレンダーやります 2026」にて宣言した一人アドベントカレンダーを完走した感想をつらつら語ります。]]></summary>
+        <content type="html"><![CDATA[<p>記事「<a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026/">一人アドベントカレンダーやります 2026</a>」にて宣言した一人アドベントカレンダーを完走した感想をつらつら語ります。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="懺悔">懺悔<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/#%E6%87%BA%E6%82%94" class="hash-link" aria-label="懺悔 への直接リンク" title="懺悔 への直接リンク" translate="no">​</a></h2>
+<p>当初掲げていた動機は以下でした:</p>
+<blockquote>
+<ul>
+<li class="">英語の writing の練習</li>
+<li class="">日本のプロデューサーやレーベルは海外に負けず劣らず激アツなんだからもっと知られるべき</li>
+</ul>
+</blockquote>
+<p>ここで懺悔します。英訳を自分で書いた記事は最初の 3 本のみ（開始宣言の記事を含めると 4 本）でした。AI に英訳してもらってて、そのアウトプットの確認はしていたので reading の練習にはなりましたが writing の練習にはなりませんでした。ホンマにすまんかった。1 つの記事の執筆に少なくとも 5, 6 時間はかかるので、そこから毎日英訳するのはかなり厳しかったです。別の形で writing を練習したいところ。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="小説的な言い回し">小説的な言い回し<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/#%E5%B0%8F%E8%AA%AC%E7%9A%84%E3%81%AA%E8%A8%80%E3%81%84%E5%9B%9E%E3%81%97" class="hash-link" aria-label="小説的な言い回し への直接リンク" title="小説的な言い回し への直接リンク" translate="no">​</a></h2>
+<p>僕は大学が情報系だったので、レポートや論文の執筆の段階で技術文書の書き方を叩き込まれたわけです。普段の仕事ではソフトウェアエンジニアをやっているのもあり、比喩表現など小説的な言い回しとは距離がある生活を送ってきています。ですがガッチガチの文章だと熱が伝わりづらいだろうということで、今回のアドカレの記事は意図的に小説的な言い回しを多用してみました。普段しないことをやってみるのは楽しいですね。一方で苦労もあって、普段インプットするものもほとんどが技術文書なので、伝えたいことを詩的に書き起こせない場面が多々ありました。大昔に小説を少し書いていたので、昔取った杵柄を押し入れの奥から掘り出してきてなんとか、という感じでした。来年はもう少し読む文章の幅を広くしたいなぁという気持ち。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="好きな音楽の文脈をもっと知れた">好きな音楽の文脈をもっと知れた<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/#%E5%A5%BD%E3%81%8D%E3%81%AA%E9%9F%B3%E6%A5%BD%E3%81%AE%E6%96%87%E8%84%88%E3%82%92%E3%82%82%E3%81%A3%E3%81%A8%E7%9F%A5%E3%82%8C%E3%81%9F" class="hash-link" aria-label="好きな音楽の文脈をもっと知れた への直接リンク" title="好きな音楽の文脈をもっと知れた への直接リンク" translate="no">​</a></h2>
+<p>アドカレ期間中は、記事を書くため、自分が持っている知識たちの間にある隙間を繰り返し埋めていました。なので好きな音楽の文脈をこれまで以上に知れて良かったです。特に Hardcore 系はかなり雑に聴いていたので、細かいジャンルの違いやジャンルの歴史を知る良い機会になりました。</p>
+<p>文脈を調べる過程で知った、音楽専業じゃないプロデューサーが思ったより多い事実は衝撃的でした。そういった人が一定数いるとは知っていたけれど、僕が思うよりはるかに多かったです。仕事が別にありながら曲を書いたり DJ したり etcetc……と精力的に活動する姿を見て、僕も頑張らなきゃなぁと思いました（小並感）。頑張ってる人を見ると感化されるねんな。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="遅れた記事-0-本">遅れた記事 0 本？<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/#%E9%81%85%E3%82%8C%E3%81%9F%E8%A8%98%E4%BA%8B-0-%E6%9C%AC" class="hash-link" aria-label="遅れた記事 0 本？ への直接リンク" title="遅れた記事 0 本？ への直接リンク" translate="no">​</a></h2>
+<p>UTC 換算だと 0 本です。JST 換算だと DAY 20, 25 は遅れちゃいましたが、まぁ寝るまでその日なので。遅れた記事は 0 本ですｽｺﾞｲ！</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="最後にタイトルを一覧してみる">最後にタイトルを一覧してみる<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/#%E6%9C%80%E5%BE%8C%E3%81%AB%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E3%82%92%E4%B8%80%E8%A6%A7%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B" class="hash-link" aria-label="最後にタイトルを一覧してみる への直接リンク" title="最後にタイトルを一覧してみる への直接リンク" translate="no">​</a></h2>
+<p>タイトルは結構こだわってつけています。イントロの文章も記事を読み進めるかどうかの判断材料になるので、これも同じくらい。ここではタイトルのみ一覧してみましょう。</p>
+<ul>
+<li class="">DAY 1: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-ko3/">日本の King of House、KO3</a></li>
+<li class="">DAY 2: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-hiroshi-okubo/">日本の夏を House で支える Hiroshi Okubo</a></li>
+<li class="">DAY 3: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-musicarus/">Musicarus: Bootleg から始まった物語は、いま</a></li>
+<li class="">DAY 4: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-protocollon/">PROTOCOLLON: 「ハウスって音楽が流行ってるらしいね」</a></li>
+<li class="">DAY 5: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-mk/">MK (JPN): 最愛の人と共に</a></li>
+<li class="">DAY 6: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/">aran: 情緒を揺さぶる音の貴公子</a></li>
+<li class="">DAY 7: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-roy-yano/">Roy Yano (ex-Dotnoi): 踊れる Pops、歌える House</a></li>
+<li class="">DAY 8: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-tom-i-that-fancy-i/">Tom-i / That Fancy I: 比類なきグルーブで刻む Bass House と UK Garage</a></li>
+<li class="">DAY 9: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-spraybox/">SPRAYBOX: 日本の UK、色鮮やかに輝きて</a></li>
+<li class="">DAY 10: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-we-die-young/">WE DIE YOUNG: Trap Gimlet</a></li>
+<li class="">DAY 11: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-masayoshi-iimori/">Masayoshi Iimori: 世界とジャンルを股にかける男</a></li>
+<li class="">DAY 12: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-dancerush-stardom/">DANCERUSH STARDOM: LET'S DANCE!</a></li>
+<li class="">DAY 13: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-tatsunoshin/">Tatsunoshin: 世界の轟音</a></li>
+<li class="">DAY 14: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-usao-shandy-kubota/">USAO / Shandy Kubota: 破壊と慈愛</a></li>
+<li class="">DAY 15: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-tpazolite/">t+pazolite: 落ち着きがないようで落ち着きがある、落ち着きがないかもしれない男</a></li>
+<li class="">DAY 16: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-wavforme/">wavforme: 夜の街を駆る</a></li>
+<li class="">DAY 17: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aiobahn/">Aiobahn: 存在しないノスタルジー</a></li>
+<li class="">DAY 18: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-giga/">Giga: ボーカロイドの可能性を拓く</a></li>
+<li class="">DAY 19: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-de-de-mouse/">DE DE MOUSE: 期待の超大型新人</a></li>
+<li class="">DAY 20: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-den-on-bu/">電音部（を ↔︎ が）作った文化</a></li>
+<li class="">DAY 21: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-motto-music/">MOTTO MUSIC: 歌モノダンスミュージックのインターセクション</a></li>
+<li class="">DAY 22: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-picco/">picco: 唯一無二の kawaii ボカロ曲</a></li>
+<li class="">DAY 23: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-yunosuke/">雄之助: ボカロ EDM、ベースで全てを破壊</a></li>
+<li class="">DAY 24: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-kz-livetune/">kz / livetune: 人生</a></li>
+<li class="">DAY 25: <a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-taku-inoue/">TAKU INOUE: 宙で踊る</a></li>
+</ul>
+<p>はぇ〜これ毎日書いたの我ながらすごいな（自画自賛）。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="まとめ">まとめ<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-retrospective/#%E3%81%BE%E3%81%A8%E3%82%81" class="hash-link" aria-label="まとめ への直接リンク" title="まとめ への直接リンク" translate="no">​</a></h2>
+<p>本稿では一人アドベントカレンダー（2026）を簡単に振り返りました。楽しかった。でも冗談抜きで二度とやりたくないです。</p>
+<p>次の執筆者はあなただ！（最悪のチェーンメール）</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[TAKU INOUE: 宙で踊る]]></title>
         <id>https://ajfafg.github.io/blog/solo-advent-calendar-2026-taku-inoue/</id>
@@ -790,44 +848,6 @@
 </li>
 <li class=""><a href="https://soundcloud.com/roy_yano" target="_blank" rel="noopener noreferrer" class="">SoundCloud</a></li>
 <li class=""><a href="https://x.com/RoyYanoMusic" target="_blank" rel="noopener noreferrer" class="">X</a></li>
-</ul>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[aran: 情緒を揺さぶる音の貴公子]]></title>
-        <id>https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/</id>
-        <link href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/"/>
-        <updated>2026-12-06T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[本稿は「日本のダンスミュージックシーンで活躍する、個人的に激アツなプロデューサー・レーベル」DAY 6 の記事です。]]></summary>
-        <content type="html"><![CDATA[<p>本稿は「<a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026/">日本のダンスミュージックシーンで活躍する、個人的に激アツなプロデューサー・レーベル</a>」DAY 6 の記事です。</p>
-<p>UK Hardcore を主軸にするプロデューサーである aran。その他に Progressive House や Trance など幅広いジャンルの曲を手がける彼ですが、どれも一貫してリスナーの情緒を揺さぶるメロディアスな作風になっています。本稿では、音の貴公子の異名を持つ aran の世界の一端に触れてみます。</p>
-<!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="初めの一曲">初めの一曲<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/#%E5%88%9D%E3%82%81%E3%81%AE%E4%B8%80%E6%9B%B2" class="hash-link" aria-label="初めの一曲 への直接リンク" title="初めの一曲 への直接リンク" translate="no">​</a></h2>
-<p>（音量に注意）</p>
-<iframe class="player_hk_o" src="https://www.youtube-nocookie.com/embed/8ctsRGr56BE" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen=""></iframe>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="progressive-house-プロデューサーとしての一面">Progressive House プロデューサーとしての一面<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/#progressive-house-%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E4%B8%80%E9%9D%A2" class="hash-link" aria-label="Progressive House プロデューサーとしての一面 への直接リンク" title="Progressive House プロデューサーとしての一面 への直接リンク" translate="no">​</a></h2>
-<p>初めの一曲の「aran, Tia - Lost in the Mist」は、メロディアスな Progressive House です。終始どんよりとした雰囲気で展開も少なく、暗澹たる気持ちを表しているように感じられます。一方で、循環コードはメジャー（D#）で終止しており、また歌唱は「それでも踏み出して 何かが変わる気がして」と終わり、先行きのない中もがく意思が垣間見えます。あとこういった雰囲気の Progressive House はインスト曲が多いと感じており、歌唱が入ってること自体が新鮮です。名曲。</p>
-<p><a class="" href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-hiroshi-okubo/">DAY 2 で紹介した AD<!-- -->:HOUSE</a> には姉妹シリーズである AD<!-- -->:Progressive<!-- --> House があります。その名のとおり Progressive House を扱うコンピレーションアルバムなのですが、こちらからも aran は楽曲をリリースしています（e.g. 「<a href="https://www.youtube.com/watch?v=U9d-BQfZkVc" target="_blank" rel="noopener noreferrer" class="">aran - Hakumei in the Hill</a>」）。ぜひ併せてチェックしてください。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="trance-プロデューサーとしての一面">Trance プロデューサーとしての一面<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/#trance-%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E4%B8%80%E9%9D%A2" class="hash-link" aria-label="Trance プロデューサーとしての一面 への直接リンク" title="Trance プロデューサーとしての一面 への直接リンク" translate="no">​</a></h2>
-<p>たくさんあります AD シリーズ。AD<!-- -->:TRANCE<!-- --> は Trance を扱うコンピレーションアルバムです。以下は AD<!-- -->:TRANCE<!-- --> 9 から「aran - Refraction」:</p>
-<iframe class="player_hk_o" src="https://www.youtube-nocookie.com/embed/HNkLanovB5M" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen=""></iframe>
-<p>一聴しただけでわかる aran サウンド。情緒的な音の数々、近未来的なアルペジオ、デッカい空間、全てが至高です。2nd ドロップ前のビルドアップが巧みで、UK Hardcore などのジャンルで見られるフェイクドロップのようなものが入っています。フェイクドロップによる驚きとそのタメの長さからドロップの期待感が際限なく高まり、ドロップの開放感がとてつもないです。あまりに良い。</p>
-<p>街灯とビルが立ち並ぶ夜の歩道を歩く中、少し体を揺らしながら聴きたい、そんな一曲です。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="pops-プロデューサーとしての一面">Pops プロデューサーとしての一面<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/#pops-%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E4%B8%80%E9%9D%A2" class="hash-link" aria-label="Pops プロデューサーとしての一面 への直接リンク" title="Pops プロデューサーとしての一面 への直接リンク" translate="no">​</a></h2>
-<iframe class="player_hk_o" src="https://www.youtube-nocookie.com/embed/fSSnF0Z37DQ" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen=""></iframe>
-<p>aran はいくつか楽曲提供も行っています。最後に紹介する曲は、La prière という音楽ユニットに提供された「La prière - キミとDriven Star」です。</p>
-<p>一昔前のエレクトロポップ感から生まれる郷愁がたまりません。懐かしさのあまり体の内側が熱くなり、涙腺に響きます。俺この曲小学生の頃聴いてたわ……（存在しない記憶）。なおラスサビでは半音上に転調していますが、これは Pops で多用される手法です。半音上のスケールは五度圏的に離れているのもあり強引に転調すると違和感があるのですが、この曲は綺麗に転調しており聴き心地が良いです。aran のセンスが光る一曲です。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="おまけ-uk-hardcore-プロデューサーとしての一面">おまけ: UK Hardcore プロデューサーとしての一面<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/#%E3%81%8A%E3%81%BE%E3%81%91-uk-hardcore-%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E4%B8%80%E9%9D%A2" class="hash-link" aria-label="おまけ: UK Hardcore プロデューサーとしての一面 への直接リンク" title="おまけ: UK Hardcore プロデューサーとしての一面 への直接リンク" translate="no">​</a></h2>
-<p>aran が主に手がけるジャンルは UK Hardcore です。この側面については他に良い記事があるので、そちらを参考にしていただけると幸いです:</p>
-<ul>
-<li class=""><a href="https://note.com/obsermanyory/n/n8a1f1f5f132b" target="_blank" rel="noopener noreferrer" class="">君はaranを知っているか？｜manyor</a></li>
-<li class=""><a href="https://3qua9la-notebook.hatenablog.com/entry/2020/10/26/002643" target="_blank" rel="noopener noreferrer" class="">【音楽】作業のお供に、aranの楽曲はいかがですか - 0と1の間でティータイム</a></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="まとめ">まとめ<a href="https://ajfafg.github.io/blog/solo-advent-calendar-2026-aran/#%E3%81%BE%E3%81%A8%E3%82%81" class="hash-link" aria-label="まとめ への直接リンク" title="まとめ への直接リンク" translate="no">​</a></h2>
-<p>本稿では、UK Hardcore を除く様々なジャンルの観点から aran のメロディアスな楽曲を紹介しました。</p>
-<p>音の貴公子の異名に相応しい音作りで多くのリスナーの情緒を揺さぶる aran。ぜひ UK Hardcore 以外の視点でもチェックしてみてください。</p>
-<ul>
-<li class=""><a href="https://open.spotify.com/artist/4FvSs32NRc6sS3V8ylZrzq" target="_blank" rel="noopener noreferrer" class="">Spotify</a></li>
-<li class=""><a href="https://x.com/_aran" target="_blank" rel="noopener noreferrer" class="">X</a></li>
 </ul>]]></content>
     </entry>
 </feed>
