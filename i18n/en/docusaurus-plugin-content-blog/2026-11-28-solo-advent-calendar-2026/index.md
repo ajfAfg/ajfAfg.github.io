@@ -34,3 +34,7 @@ Here's why I'm writing this series:
 - To get Japanese producers and labels the attention they deserve. They're just as awesome as anyone else in the world.
 
 Of course, some Japanese producers and labels are already well known outside Japan, and some genres born in Japan, like kawaii future bass, have gone viral around the world. Still, I sometimes feel the scene deserves even more attention. I hope this series helps you discover how great Japanese music is.
+
+## Update
+
+I wrote a retrospective: [Looking Back on My Solo Advent Calendar 2026](/blog/solo-advent-calendar-2026-retrospective)
