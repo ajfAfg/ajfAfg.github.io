@@ -16,6 +16,19 @@ slug: solo-advent-calendar-2026-retrospective
 
 ここで懺悔します。英訳を自分で書いた記事は最初の 3 本のみ（開始宣言の記事を含めると 4 本）でした。AI に英訳してもらってて、そのアウトプットの確認はしていたので reading の練習にはなりましたが writing の練習にはなりませんでした。ホンマにすまんかった。1 つの記事の執筆に少なくとも 5, 6 時間はかかるので、そこから毎日英訳するのはかなり厳しかったです。別の形で writing を練習したいところ。
 
+## 反響
+
+紹介したプロデューサーから本アドカレの記事に言及していただけたのは嬉しかったですね。どの記事も文脈を織り交ぜながら気合入れて書いているので、アドカレ期間中の励みになっていました。マジでありがとうございます……！
+
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ここまでしっかり自分についての記事を書かれた事ないからめちゃ嬉しい！
+King of Houseはマジで言い過ぎだけどありがとうございます🙇</p>&mdash; KO3 (@KO3_untitled) <a href="https://x.com/KO3_untitled/status/2127965823281336524?ref_src=twsrc%5Etfw">December 2, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">こういうの滅多にないので本当にありがたい</p>&mdash; Xi / Musicarus (@Xi_DJ) <a href="https://x.com/Xi_DJ/status/2128780822308327709?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+日本国外の人にリーチしたいので、英語版は Medium に転載しています。基本無風だけど [Tatsunoshin の記事はちょっと伸びてましたね](https://medium.com/@ajfAfg/tatsunoshin-the-worlds-roar-ajfafg-s-house-fe07b23e5807)。彼がワールドワイドな点も一枚噛んでそう。読んでいただきありがとうございます。この調子でもっと日本の素晴らしいダンスミュージックが日本国外に知られることを願うばかりです。
+
 ## 小説的な言い回し
 
 僕は大学が情報系だったので、レポートや論文の執筆の段階で技術文書の書き方を叩き込まれたわけです。普段の仕事ではソフトウェアエンジニアをやっているのもあり、比喩表現など小説的な言い回しとは距離がある生活を送ってきています。ですがガッチガチの文章だと熱が伝わりづらいだろうということで、今回のアドカレの記事は意図的に小説的な言い回しを多用してみました。普段しないことをやってみるのは楽しいですね。一方で苦労もあって、普段インプットするものもほとんどが技術文書なので、伝えたいことを詩的に書き起こせない場面が多々ありました。大昔に小説を少し書いていたので、昔取った杵柄を押し入れの奥から掘り出してきてなんとか、という感じでした。来年はもう少し読む文章の幅を広くしたいなぁという気持ち。
