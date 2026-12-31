@@ -34,7 +34,7 @@ Rust
 
 https://github.com/ajfAfg/bean
 
-Erlang における、プロセス間の依存関係をもとに「最適」な監視ツリーを自動生成するツール。修士課程の研究の一環で開発した。絶対にバグを出したくなかったので、プロパティベーステストを始めとして自動テストに力を入れた。アルゴリズムの研究だったのでもちろん証明を書く必要があるが、簡易的な証明としてもプロパティベーステストを利用した（筋の悪いアルゴリズム・命題だと、何回かテストを回すと反例が見つかって便利）。[詳細（ってほどでもないが）はこちら。](/blog/sasaetesou-tech-no1)
+Erlang における、プロセス間の依存関係をもとに「最適」な監視ツリーを自動生成するツール。修士課程の研究の一環で開発した。絶対にバグを出したくなかったので、プロパティベーステストを始めとして自動テストに力を入れた。アルゴリズムの研究だったのでもちろん証明を書く必要があるが、簡易的な証明としてもプロパティベーステストを利用した（筋の悪いアルゴリズム・命題だと、何回かテストを回すと反例が見つかって便利）。<a href="/blog/sasaetesou-tech-no1/">詳細（ってほどでもないが）はこちら。</a>
 
 **使用技術**
 
@@ -44,7 +44,7 @@ Erlang, Rebar3, PropEr
 
 https://katapa.app/
 
-Calculus of inductive constructions を理論的基盤とする、Scratch 風の GUI で証明を記述可能な日本語定理証明支援系。技育展 2023 に出展した。Rocq（旧 Coq）の偉大さ、巨大さを実感した。[詳細はこちら。](/blog/geek-ten-2023)
+Calculus of inductive constructions を理論的基盤とする、Scratch 風の GUI で証明を記述可能な日本語定理証明支援系。技育展 2023 に出展した。Rocq（旧 Coq）の偉大さ、巨大さを実感した。<a href="/blog/geek-ten-2023/">詳細はこちら。</a>
 
 **使用技術**
 
@@ -64,7 +64,7 @@ OCaml, Menhir, Alcotest, cram
 
 https://github.com/ajfAfg/vscode-punched-card
 
-技育 CAMP ハッカソン vol.5 で開発した、パンチカード風 GUI でファイルを編集可能な VSCode 拡張。VSCode 上で React を動かした。[詳細はこちら。](/blog/giiku-camp-vol7-2022)
+技育 CAMP ハッカソン vol.5 で開発した、パンチカード風 GUI でファイルを編集可能な VSCode 拡張。VSCode 上で React を動かした。<a href="/blog/giiku-camp-vol7-2022/">詳細はこちら。</a>
 
 **使用技術**
 

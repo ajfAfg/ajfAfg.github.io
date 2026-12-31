@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import type * as Preset from "@docusaurus/preset-classic";
 import type { Config } from "@docusaurus/types";
 import { themes as prismThemes } from "prism-react-renderer";
@@ -26,6 +27,26 @@ const localePathPrefix =
 	currentLocale !== defaultLocale
 		? `/${currentLocale}`
 		: "";
+
+// NOTE:
+// 英訳のない記事も、デフォルトでは英語版サイトに日本語の原文のまま作られる。
+// すると同じ内容のページが日英の2つの URL に存在することになり、
+// Google が日本語版を重複ページとして扱ってインデックスしなくなる。
+// そこで、英語版などデフォルト以外のロケールのビルドでは、翻訳のない記事を除外する。
+// 日本語版の記事の言語切り替えから英語版に移ると 404 になるが、それは許容する。
+// 参考: https://support.google.com/webmasters/answer/7440203#duplicate_page_with_proper_canonical_tag
+const untranslatedBlogDirs = localePathPrefix
+	? fs
+			.readdirSync("blog", { withFileTypes: true })
+			.filter((entry) => entry.isDirectory())
+			.map((entry) => entry.name)
+			.filter(
+				(name) =>
+					!fs.existsSync(
+						`i18n/${currentLocale}/docusaurus-plugin-content-blog/${name}`,
+					),
+			)
+	: [];
 
 const config: Config = {
 	title,
@@ -85,6 +106,14 @@ const config: Config = {
 					onInlineAuthors: "warn",
 					onUntruncatedBlogPosts: "warn",
 					remarkPlugins: [remarkImageRowInsideFigure, remarkEmbed],
+					exclude: [
+						// Docusaurus のデフォルトの除外パターン
+						"**/_*.{js,jsx,ts,tsx,md,mdx}",
+						"**/_*/**",
+						"**/*.test.{js,jsx,ts,tsx}",
+						"**/__tests__/**",
+						...untranslatedBlogDirs.map((dir) => `${dir}/**`),
+					],
 				},
 				pages: {
 					remarkPlugins: [remarkImageRowInsideFigure, remarkEmbed],
@@ -148,51 +177,55 @@ const config: Config = {
 		// NOTE:
 		// 個人ブログ刷新にあたって、ブログ記事の URL が変更されたため、
 		// 古い URL から新しい URL へのリダイレクトを設定している。
+		// 古い URL は日本語版にしかないため、英語版などデフォルト以外のロケールでは作らない
+		// （リダイレクト先の記事が除外されていると、ビルドエラーになる）。
 		[
 			"@docusaurus/plugin-client-redirects",
 			{
-				redirects: [
-					{
-						from: "/giiku-camp-vol5-2022",
-						to: "/blog/giiku-camp-vol5-2022",
-					},
-					{
-						from: "/hello-world",
-						to: "/blog/hello-world",
-					},
-					{
-						from: "/giiku-camp-vol7-2022",
-						to: "/blog/giiku-camp-vol7-2022",
-					},
-					{
-						from: "/yumemi-frontend-1day-2022",
-						to: "/blog/yumemi-frontend-1day-2022",
-					},
-					{
-						from: "/chatwork-summer-internship-2022",
-						to: "/blog/chatwork-summer-internship-2022",
-					},
-					{
-						from: "/cybozu-intenship-2022",
-						to: "/blog/cybozu-intenship-2022",
-					},
-					{
-						from: "/cybozu-offer-acceptance",
-						to: "/blog/cybozu-offer-acceptance",
-					},
-					{
-						from: "/geek-ten-2023",
-						to: "/blog/geek-ten-2023",
-					},
-					{
-						from: "/taimen-ceed-in-kochi-2023",
-						to: "/blog/taimen-ceed-in-kochi-2023",
-					},
-					{
-						from: "/sasaetesou-tech-no1",
-						to: "/blog/sasaetesou-tech-no1",
-					},
-				],
+				redirects: localePathPrefix
+					? []
+					: [
+							{
+								from: "/giiku-camp-vol5-2022",
+								to: "/blog/giiku-camp-vol5-2022",
+							},
+							{
+								from: "/hello-world",
+								to: "/blog/hello-world",
+							},
+							{
+								from: "/giiku-camp-vol7-2022",
+								to: "/blog/giiku-camp-vol7-2022",
+							},
+							{
+								from: "/yumemi-frontend-1day-2022",
+								to: "/blog/yumemi-frontend-1day-2022",
+							},
+							{
+								from: "/chatwork-summer-internship-2022",
+								to: "/blog/chatwork-summer-internship-2022",
+							},
+							{
+								from: "/cybozu-intenship-2022",
+								to: "/blog/cybozu-intenship-2022",
+							},
+							{
+								from: "/cybozu-offer-acceptance",
+								to: "/blog/cybozu-offer-acceptance",
+							},
+							{
+								from: "/geek-ten-2023",
+								to: "/blog/geek-ten-2023",
+							},
+							{
+								from: "/taimen-ceed-in-kochi-2023",
+								to: "/blog/taimen-ceed-in-kochi-2023",
+							},
+							{
+								from: "/sasaetesou-tech-no1",
+								to: "/blog/sasaetesou-tech-no1",
+							},
+						],
 			},
 		],
 	],
